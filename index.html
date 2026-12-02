@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#294647" />
+    <meta name="description" content="在北岩建起主堡，骑马守住东侧山口。" />
+    <title>灰潮守望 · 北岩</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main id="map" class="battlefield" aria-label="灰潮守望游戏战场">
+      <canvas id="scene" tabindex="0" aria-label="战场。WASD 移动，Shift 疾驰，空格交互，R 指挥守军，H 查看手册"></canvas>
+      <div class="vignette"></div>
+      <canvas id="hud" aria-hidden="true"></canvas>
+      <div id="hud-controls" aria-label="战场操作"></div>
+      <div id="toast" class="toast" role="status"></div>
+      <p id="aria-summary" class="sr-only"></p>
+    </main>
+    <dialog id="dialog" aria-labelledby="modal-title">
+      <div class="dialog-inner">
+        <button class="close-dialog" type="button" aria-label="关闭"><i data-icon="close"></i></button>
+        <div class="modal-emblem" id="modal-icon"></div>
+        <div class="modal-kicker" id="modal-kicker"></div>
+        <h2 id="modal-title"></h2>
+        <div class="modal-copy" id="modal-copy"></div>
+        <div class="modal-actions" id="modal-actions"></div>
+      </div>
+    </dialog>
+    <script defer src="./js/campaign.js"></script>
+    <script defer src="./js/terrain.js"></script>
+    <script defer src="./js/game.js"></script>
+    <script defer src="./js/controls.js"></script>
+    <script defer src="./js/saves.js"></script>
+    <script defer src="./js/geometry.js"></script>
+    <script defer src="./js/landscape.js"></script>
+    <script defer src="./js/lighting.js"></script>
+    <script defer src="./js/art.js"></script>
+    <script defer src="./js/hud.js"></script>
+    <script defer src="./js/main.js"></script>
+  </body>
+</html>
